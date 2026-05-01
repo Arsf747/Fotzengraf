@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fotzengraf</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="teststyle.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+          <h1><a class="navbar-brand" href="#">Fotzengraf</a></h1>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link" href="#home">Über uns</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#galary">Katalog</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#zapic">Sich anmelden</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <h2 id="home">Wir fotografieren Fotzen für Ihr Geld</h2>
+    <p>
+      im Fotzengraf
+    </p>
+    <h2 id="galary">Galerie</h2>
+    <div class="galary">
+      <img class="rounded" src="img/img1.jpg" alt="Fotzen" />
+      <img class="rounded" src="img/img2.jpg" alt="Fotzen" />
+      <img class="rounded" src="img/img3.jpg" alt="Fotzen" />
+    </div>
+
+    <form id="zapic">
+        <div class="mb-3">
+          <label for="exampleInputPassword1" class="form-label">Ihr Name</label>
+          <input
+            type="text"
+            class="form-control"
+            id="exampleInputPassword1"
+          />
+        </div>
+      <div class="mb-3">
+        <label for="exampleInputEmail1" class="form-label">E-mail</label>
+        <input
+          type="email"
+          class="form-control"
+          id="exampleInputEmail1"
+          aria-describedby="emailHelp"
+        /></div>
+        <div class="mb-3">
+        <label for="exampleInputPassword1" class="form-label">Fotzen Name</label>
+        <input
+            type="text"
+            class="form-control"
+            id="exampleInputPassword1"
+          />
+    <button type="submit" class="btn btn-primary">Sich anmelden</button>
+    </form>
+  </body>
+</html>
